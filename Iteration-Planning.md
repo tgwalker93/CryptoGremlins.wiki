@@ -21,10 +21,31 @@ We assigned 2 story points for expanding the detail and organization of our user
 
 We assigned 2 story points for setting up the wiki.
 
+Setup node backend API routes
+
+Setup connection with MongoDB (Mongoose)
+
+Setup mocha test
+
+Setup simple API call with CoinMarketCap API (Setup Data Collector Application) (Use Provenance or Node Schedule) 
+
 ### Iteration 3
+Displaying original list on the homepage
+
+Allow user to add a comment
+
+Do we want to build a separate application as a data collector? 
+
+Setup Data Analyzer Application (Grab data from DB)
 
 
 ### Iteration 4
+
+Spam Detection
+
+Reviews
+
+Filtering 
 
 
 
