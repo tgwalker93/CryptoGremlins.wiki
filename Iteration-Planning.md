@@ -21,6 +21,12 @@ We assigned 2 story points for expanding the detail and organization of our user
 
 We assigned 2 story points for setting up the wiki.
 
+### Iteration 3
+
+
+### Iteration 4
+
+
 
 ## Project Expectations
 At this point, we expect to need exactly 3 more iterations to complete our project based on our current backlog of [user stories](https://www.pivotaltracker.com/n/projects/2557899). We are currently moving at a velocity of 6 points per iteration, and have a total of 18 story points in our backlog currently. However, we expect that once we start coding we will increase our velocity and end up adding a couple more user stories before all said and done.
