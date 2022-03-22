@@ -21,13 +21,21 @@ We assigned 2 story points for expanding the detail and organization of our user
 
 We assigned 2 story points for setting up the wiki.
 
-Setup node backend API routes
+Setup node backend API routes (Tyler)
 
-Setup connection with MongoDB (Mongoose)
+Setup connection with MongoDB (Mongoose) (Tyler)
 
-Setup mocha test
+Setup mocha test (Tyler)
 
-Setup simple API call with CoinMarketCap API (Setup Data Collector Application) (Use Provenance or Node Schedule) 
+Setup simple API call with CoinMarketCap API (Setup Data Collector Application) (Use Provenance or Node Schedule) (Adam)
+
+Setup Heroku for Data Collector/Data Analyzer (Alex)
+
+Setup initial Data Analyzer Applicator (Alex)
+
+Explore Production Monitoring (Chidema)
+
+Integration and Unit Testing (Chidema)
 
 ### Iteration 3
 Displaying original list on the homepage
@@ -37,7 +45,6 @@ Allow user to add a comment
 Do we want to build a separate application as a data collector? 
 
 Setup Data Analyzer Application (Grab data from DB)
-
 
 ### Iteration 4
 
