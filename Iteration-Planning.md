@@ -17,3 +17,7 @@ We assigned 1 story point to getting our basic app deployed to Heroku.
 We assigned 2 story points to getting set up with Pivotal Tracker and crafting user stories.
 
 ### Iteration 2
+
+
+## Project Expectations
+At this point, we expect to need exactly 3 more iterations to complete our project based on our current backlog of [user stories](https://www.pivotaltracker.com/n/projects/2557899). We are currently moving at a velocity of 6 points per iteration, and have a total of 18 story points in our backlog currently. However, we expect that once we start coding we will increase our velocity and end up adding a couple more user stories before all said and done.
