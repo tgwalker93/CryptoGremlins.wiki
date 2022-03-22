@@ -17,6 +17,9 @@ We assigned 1 story point to getting our basic app deployed to Heroku.
 We assigned 2 story points to getting set up with Pivotal Tracker and crafting user stories.
 
 ### Iteration 2
+We assigned 2 story points for expanding the detail and organization of our user stories.
+
+We assigned 2 story points for setting up the wiki.
 
 
 ## Project Expectations
