@@ -21,21 +21,21 @@ We assigned 1 story points for expanding the detail and organization of our user
 
 We assigned 1 story points for setting up the wiki.
 
-Setup node backend API routes (Tyler) [related story](https://www.pivotaltracker.com/story/show/181532678)
+Setup node backend API routes (Tyler - 1 point) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Setup connection with MongoDB (Mongoose) (Tyler) [related story](https://www.pivotaltracker.com/story/show/181532678)
+Setup connection with MongoDB (Mongoose) (Tyler - 1 point) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Setup mocha test (Tyler)  [related story](https://www.pivotaltracker.com/story/show/181731283)
+Setup mocha test (Tyler - 1 point)  [related story](https://www.pivotaltracker.com/story/show/181731283)
 
-Setup simple API call with CoinMarketCap API -- initialize data collector app (Adam) [related story](https://www.pivotaltracker.com/story/show/181532678)
+Setup simple API call with CoinMarketCap API -- initialize data collector app (Adam - 1 point) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Setup Heroku for Data Collector/Data Analyzer (Alex) [related story](https://www.pivotaltracker.com/story/show/181731320)
+Setup Heroku for Data Collector/Data Analyzer (Alex - 1 point) [related story](https://www.pivotaltracker.com/story/show/181731320)
 
-Setup initial Data Analyzer Applicator (Alex) [related story](https://www.pivotaltracker.com/story/show/181532678)
+Setup initial Data Analyzer Applicator (Alex 1 - point) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Explore Production Monitoring (Chidema) [related story](https://www.pivotaltracker.com/story/show/181731320)
+Explore Production Monitoring (Chidema - 1 point) [related story](https://www.pivotaltracker.com/story/show/181731320)
 
-Integration and Unit Testing (Chidema) [related story](https://www.pivotaltracker.com/story/show/181731283)
+Integration and Unit Testing (Chidema - 1 point) [related story](https://www.pivotaltracker.com/story/show/181731283)
 
 ### Iteration 3
 Displaying original list on the homepage [related story](https://www.pivotaltracker.com/story/show/181532678)
