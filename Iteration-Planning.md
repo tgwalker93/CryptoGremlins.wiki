@@ -2,7 +2,7 @@
 |Iteration #|Time Period| Velocity (predicted) | Velocity (actual) |
 |:---|:---:|:---|:---:|
 |1| 3/4 - 3/17 | N/A | 6 |
-|2| 3/18 - 3/31 | N/A | 6 |
+|2| 3/18 - 3/31 | 6 | 6 |
 |3| 4/1 - 4/14 | | |
 |4| 4/15 - 4/28 | | |
 
@@ -17,25 +17,25 @@ We assigned 1 story point to getting our basic app deployed to Heroku.
 We assigned 2 story points to getting set up with Pivotal Tracker and crafting user stories.
 
 ### Iteration 2
-We assigned 2 story points for expanding the detail and organization of our user stories.
+We assigned 1 story points for expanding the detail and organization of our user stories.
 
-We assigned 2 story points for setting up the wiki.
+We assigned 1 story points for setting up the wiki.
 
-Setup node backend API routes (Tyler)
+Setup node backend API routes (Tyler) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Setup connection with MongoDB (Mongoose) (Tyler)
+Setup connection with MongoDB (Mongoose) (Tyler) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Setup mocha test (Tyler)
+Setup mocha test (Tyler)  [related story](https://www.pivotaltracker.com/story/show/181731283)
 
-Setup simple API call with CoinMarketCap API (Setup Data Collector Application) (Use Provenance or Node Schedule) (Adam)
+Setup simple API call with CoinMarketCap API -- initialize data collector app (Adam) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Setup Heroku for Data Collector/Data Analyzer (Alex)
+Setup Heroku for Data Collector/Data Analyzer (Alex) [related story](https://www.pivotaltracker.com/story/show/181731320)
 
-Setup initial Data Analyzer Applicator (Alex)
+Setup initial Data Analyzer Applicator (Alex) [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Explore Production Monitoring (Chidema)
+Explore Production Monitoring (Chidema) [related story](https://www.pivotaltracker.com/story/show/181731320)
 
-Integration and Unit Testing (Chidema)
+Integration and Unit Testing (Chidema) [related story](https://www.pivotaltracker.com/story/show/181731283)
 
 ### Iteration 3
 Displaying original list on the homepage
