@@ -40,11 +40,15 @@ Integration and Unit Testing (Chidema) [related story](https://www.pivotaltracke
 ### Iteration 3
 Displaying original list on the homepage [related story](https://www.pivotaltracker.com/story/show/181532678)
 
-Allow user to add a comment
+Allow user to add a comment [related story] (https://www.pivotaltracker.com/story/show/181577587)
 
-Do we want to build a separate application as a data collector? 
+Set up routes for when user clicks on specific coin [related story] (https://www.pivotaltracker.com/story/show/181577562)
 
-Setup Data Analyzer Application (Grab data from DB)
+Allow user to sort by # reviews or Market Cap [related story] (https://www.pivotaltracker.com/story/show/181577625)
+
+Allow user to rate other user comments [related story] (https://www.pivotaltracker.com/story/show/181601173)
+
+Provide option for user to sort by average rating [related story] (https://www.pivotaltracker.com/story/show/181577696)
 
 ### Iteration 4
 
