@@ -52,11 +52,11 @@ Provide option for user to sort by average rating [related story](https://www.pi
 
 ### Iteration 4
 
-Spam Detection
+Allow user to search for specific crypto projects [related story](https://www.pivotaltracker.com/story/show/181603931)
 
-Reviews
+Recommend crypto projects to user based on data analysis [related story](https://www.pivotaltracker.com/story/show/181577717)
 
-Filtering 
+Spam detection [related story](https://www.pivotaltracker.com/story/show/181577735)
 
 
 
