@@ -38,7 +38,7 @@ Explore Production Monitoring (Chidema) [related story](https://www.pivotaltrack
 Integration and Unit Testing (Chidema) [related story](https://www.pivotaltracker.com/story/show/181731283)
 
 ### Iteration 3
-Displaying original list on the homepage
+Displaying original list on the homepage [related story](https://www.pivotaltracker.com/story/show/181532678)
 
 Allow user to add a comment
 
