@@ -22,7 +22,7 @@ NOTES:
 We expanded the detail and organization of our user stories. We setup our wiki on our Github. We setup our code for our Node API endpoints, and then we setup the connection to our MongoDB.
 
 User Stories: <br />
-3 Points - [User wants to enter in information on website](https://www.pivotaltracker.com/story/show/181737325)
+3 Points - [User wants to enter in information on website](https://www.pivotaltracker.com/story/show/181737325)<br />
 3 Points - [User wants to view data](https://www.pivotaltracker.com/story/show/181737385)
 
 ### Iteration 3
