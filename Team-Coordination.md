@@ -1,6 +1,7 @@
 # Team Coordination
 
-What processes are you using to coordinate your team?
-We are collaborating
+### What processes are you using to coordinate your team?
+We are working together through our Discord server. We host several meetings throughout each Iteration. 
 
-How is work distributed across the team? Who is doing what for each iteration?
+### How is work distributed across the team? Who is doing what for each iteration?
+Tyler Walker did a lot of the setting up. Currently, we have Adam Haze working on the Data Collector portion of the application, and Alex Orlowski working on Data Analyzer portion of the application. Tyler Walker will be building out the React frontend, and the Node API endpoints to pull the data from MongoDB, I may be getting help from other developers as time permits for them. Chidima Okafor was going to look into handling our testing. We are collaborating closely, so certain tasks may share work between developers as we realize who needs help.
