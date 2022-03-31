@@ -47,7 +47,7 @@ For this Iteration, we want to be able to rate user comments, handle any analysi
 3 Points - [View coin recommendations provided by website](https://www.pivotaltracker.com/story/show/181577717)<br />
 
 
-<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/PivotalTracker.PNG" width="1200" height="500">
+<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/PivotalTracker.PNG">
 
 ## Project Expectations
 At this point, we expect to need exactly 3 more iterations to complete our project based on our current backlog of [user stories](https://www.pivotaltracker.com/n/projects/2557899). We are currently moving at a velocity of 6 points per iteration, and have a total of 18 story points in our backlog currently. However, we expect that once we start coding we will increase our velocity and end up adding a couple more user stories before all said and done.
