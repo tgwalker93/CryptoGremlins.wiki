@@ -50,4 +50,4 @@ For this Iteration, we want to be able to rate user comments, handle any analysi
 <img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/PivotalTracker.PNG">
 
 ## Project Expectations
-At this point, we expect to need exactly 3 more iterations to complete our project based on our current backlog of [user stories](https://www.pivotaltracker.com/n/projects/2557899). We are currently moving at a velocity of 6 points per iteration, and have a total of 18 story points in our backlog currently. However, we expect that once we start coding we will increase our velocity and end up adding a couple more user stories before all said and done.
+At this point, we expect to need exactly 2 more iterations to complete our project based on our current backlog of [user stories](https://www.pivotaltracker.com/n/projects/2557899). Our first Iteration was only a velocity of 3 points, and our second iteration was only a velocity of 6 points. However, for iteration 3 and 4, we plan to up the velocity to 10 points per iteration. At this point, everybody has an idea of what they need to do and now we can focus on the project.
