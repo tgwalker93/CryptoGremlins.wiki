@@ -26,17 +26,14 @@ User Stories: <br />
 3 Points - [User wants to view data](https://www.pivotaltracker.com/story/show/181737385)
 
 ### Iteration 3
-Displaying original list on the homepage [related story](https://www.pivotaltracker.com/story/show/181532678)
+NOTES:
+We want to be able to display the list of Crypto Projects on the website. For this iteration, we want to be able to add comments to user projects. We also want to be able to click on specific crypto projects and be routed to a separate page with information pertaining to that crypto project. 
 
-Allow user to add a comment [related story](https://www.pivotaltracker.com/story/show/181577587)
-
-Set up routes for when user clicks on specific coin [related story](https://www.pivotaltracker.com/story/show/181577562)
-
-Allow user to sort by # reviews or Market Cap [related story](https://www.pivotaltracker.com/story/show/181577625)
-
-Allow user to rate other user comments [related story](https://www.pivotaltracker.com/story/show/181601173)
-
-Provide option for user to sort by average rating [related story](https://www.pivotaltracker.com/story/show/181577696)
+User Stories: <br />
+2 Points - [Leave a review for a specific coin within that coin's "community"](https://www.pivotaltracker.com/story/show/181577587)<br />
+3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/story/show/181603931)<br />
+3 Points - [View a list of coins sorted by market cap, on the homepage](https://www.pivotaltracker.com/story/show/181532678)<br />
+2 Points - [select coin from the list and be taken to a page specifically for that coin that contains relevant statistics and information as well as user reviews](https://www.pivotaltracker.com/story/show/181577562)<br />
 
 ### Iteration 4
 
