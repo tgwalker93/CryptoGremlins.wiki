@@ -10,11 +10,12 @@
 ## Velocity Determination
 
 ### Iteration 1
-We assigned 3 story points to setting up our repository with a full-stack MERN application template, and getting all relevant dependencies installed.
+NOTES:
+We set up our repository with a full-stack MERN application template, and getting all relevant dependencies installed. We deployed our application to Heroku. We setup our user stories and iterations in Pivotal Tracker.
 
-We assigned 1 story point to getting our basic app deployed to Heroku.
 
-We assigned 2 story points to getting set up with Pivotal Tracker and crafting user stories.
+User Stories:
+[(3 Points) As a user, I want to see a working website that is stable and fast](https://www.pivotaltracker.com/story/show/181731320)
 
 ### Iteration 2
 We assigned 1 story points for expanding the detail and organization of our user stories.
