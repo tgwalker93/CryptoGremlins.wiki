@@ -14,8 +14,8 @@ NOTES:
 We set up our repository with a full-stack MERN application template, and getting all relevant dependencies installed. We deployed our application to Heroku. We setup our user stories and iterations in Pivotal Tracker.
 
 
-User Stories:
-[(3 Points) As a user, I want to see a working website that is stable and fast](https://www.pivotaltracker.com/story/show/181731320)
+User Stories: <br />
+<strong>3 Points - </strong>[As a user, I want to see a working website that is stable and fast](https://www.pivotaltracker.com/story/show/181731320)
 
 ### Iteration 2
 We assigned 1 story points for expanding the detail and organization of our user stories.
