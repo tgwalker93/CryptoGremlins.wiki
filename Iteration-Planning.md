@@ -19,7 +19,7 @@ User Stories: <br />
 
 ### Iteration 2
 NOTES:
-We expanded the detail and organization of our user stories. We setup our wiki on our Github. We setup our code for our Node API endpoints, and then we setup the connection to our MongoDB.
+We expanded the detail and organization of our user stories. We setup our wiki on our Github. We setup our code for our Node API endpoints, and then we setup the connection to our MongoDB. We wanted to do alot more for this iteration, but unfortunately we were not able to get it done. We plan to change our pace of work for iteration 3 and 4. 
 
 User Stories: <br />
 3 Points - [User wants to enter in information on website](https://www.pivotaltracker.com/story/show/181737325)<br />
