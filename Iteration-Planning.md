@@ -15,7 +15,7 @@ We set up our repository with a full-stack MERN application template, and gettin
 
 
 User Stories: <br />
-<strong>3 Points - </strong>[As a user, I want to see a working website that is stable and fast](https://www.pivotaltracker.com/story/show/181731320)
+3 Points - [As a user, I want to see a working website that is stable and fast](https://www.pivotaltracker.com/story/show/181731320)
 
 ### Iteration 2
 NOTES:
