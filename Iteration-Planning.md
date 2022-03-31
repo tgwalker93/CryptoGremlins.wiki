@@ -36,12 +36,16 @@ User Stories: <br />
 3 Points - [select coin from the list and be taken to a page specifically for that coin that contains relevant statistics and information as well as user reviews](https://www.pivotaltracker.com/story/show/181577562)<br />
 
 ### Iteration 4
+NOTES:
+For this Iteration, we want to be able to rate user comments, handle any analysis, and perhaps work on anything that is not actually necessary for completing the bare minimum of the project since this will be the last iteration for our project.
 
-Allow user to search for specific crypto projects [related story](https://www.pivotaltracker.com/story/show/181603931)
+2 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
+1 Points - [Rate user comments](https://www.pivotaltracker.com/story/show/181601173)<br />
+1 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
+1 Points - [Sort coins on homepage by average user rating](https://www.pivotaltracker.com/story/show/181577696)<br />
+2 Points - [Flag specific reviews as potentially fake](https://www.pivotaltracker.com/story/show/181603872)<br />
+3 Points - [View coin recommendations provided by website](https://www.pivotaltracker.com/story/show/181577717)<br />
 
-Recommend crypto projects to user based on data analysis [related story](https://www.pivotaltracker.com/story/show/181577717)
-
-Spam detection [related story](https://www.pivotaltracker.com/story/show/181577735)
 
 
 
