@@ -18,5 +18,6 @@ Our system is deployed to Heroku using a combination of Heroku for automated dep
 
 ### What design decisions have you made?
 * Use case for a Data Collector: ingesting the data offline to improve latency on the website
-* Use case for the Data Analyzer: Delete bogus reviews and to suggest coins with lots of good reviews.
+* Use case for the Data Analyzer: Suggest the coin with the most comments out of the last 30 comments.
+* Use case for Event Collaboration: Kick off an offline job for spam detection after every n comments are added.
 * Technology choice for offline jobs: went with Heroku Scheduler over alternatives such as a Cron job on a VM or using another cloud provider such as Cloud Scheduler on GCP.
