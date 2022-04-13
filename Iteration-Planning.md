@@ -1,10 +1,10 @@
 # Iteration Planning
 |Iteration #|Time Period| Velocity (predicted) | Velocity (actual) |
 |:---|:---:|:---|:---:|
-|1| 3/4 - 3/17 | 3 | 3 |
+|1| 3/4 - 3/17 | 10 | 3 |
 |2| 3/18 - 3/31 | 10 | 6 |
-|3| 4/1 - 4/14 |10|N/A|
-|4| 4/15 - 4/28 |10|N/A|
+|3| 4/1 - 4/14 |10|15|
+|4| 4/15 - 4/28 |11|N/A|
 
 
 ## Velocity Determination
