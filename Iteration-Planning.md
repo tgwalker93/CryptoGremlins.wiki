@@ -48,7 +48,6 @@ NOTES:
 For this Iteration, we want to be able to rate user comments, handle any analysis, and perhaps work on anything that is not actually necessary for completing the bare minimum of the project since this will be the last iteration for our project.
 
 3 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
-3 Points - [Rate user comments](https://www.pivotaltracker.com/story/show/181601173)<br />
 3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/n/projects/2557899/stories/181603931)<br />
 3 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
 3 Points - [Sort coins on homepage by average user rating](https://www.pivotaltracker.com/story/show/181577696)<br />
