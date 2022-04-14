@@ -38,8 +38,7 @@ User Stories: <br />
 3 Points - [View a list of coins on the landing page](https://www.pivotaltracker.com/n/projects/2557899/stories/181532678)<br />
 3 Points - [Select coin from the list and be taken to a page specifically for that coin that contains relevant statistics and information as well as user comments](https://www.pivotaltracker.com/n/projects/2557899/stories/181577562)<br />
 3 Points - [Leave a comment for a specific coin within that coin's "community"](https://www.pivotaltracker.com/n/projects/2557899/stories/181577587)<br />
-2 Points - [View a list of coins sorted by market cap, on the homepage](https://www.pivotaltracker.com/story/show/181532678)<br />
-3 Points - [https://www.pivotaltracker.com/n/projects/2557899/stories/181890300](https://www.pivotaltracker.com/n/projects/2557899/stories/181890300)<br />
+3 Points - [Have Crypto Projects sorted by Market Cap on landing page by default](https://www.pivotaltracker.com/n/projects/2557899/stories/181890300)<br />
 
 #### Iteration 3 Burndown Chart
 <img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/IterationBurndown3.png">
@@ -48,11 +47,13 @@ User Stories: <br />
 NOTES:
 For this Iteration, we want to be able to rate user comments, handle any analysis, and perhaps work on anything that is not actually necessary for completing the bare minimum of the project since this will be the last iteration for our project.
 
-2 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
-1 Points - [Rate user comments](https://www.pivotaltracker.com/story/show/181601173)<br />
-1 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
-1 Points - [Sort coins on homepage by average user rating](https://www.pivotaltracker.com/story/show/181577696)<br />
-2 Points - [Flag specific reviews as potentially fake](https://www.pivotaltracker.com/story/show/181603872)<br />
+3 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
+3 Points - [Rate user comments](https://www.pivotaltracker.com/story/show/181601173)<br />
+3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/n/projects/2557899/stories/181603931)<br />
+3 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
+3 Points - [Sort coins on homepage by average user rating](https://www.pivotaltracker.com/story/show/181577696)<br />
+3 Points - [View trending coins](https://www.pivotaltracker.com/n/projects/2557899/stories/181577732)<br />
+3 Points - [User wants to see the trending crypto projects based on most number of comments in recent time](https://www.pivotaltracker.com/n/projects/2557899/stories/181601173)<br />
 3 Points - [View coin recommendations provided by website](https://www.pivotaltracker.com/story/show/181577717)<br />
 
 <img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/PivotalTracker.PNG">
