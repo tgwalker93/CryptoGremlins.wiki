@@ -13,11 +13,11 @@
 NOTES:
 We set up our repository with a full-stack MERN application template, and getting all relevant dependencies installed. We deployed our application to Heroku. We setup our user stories and iterations in Pivotal Tracker.
 
-#### Iteration 1 Burndown Chart
-<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/IterationBurndown1.png">
-
 User Stories: <br />
 3 Points - [As a user, I want to see a working website that is stable and fast](https://www.pivotaltracker.com/story/show/181731320)
+
+#### Iteration 1 Burndown Chart
+<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/IterationBurndown1.png">
 
 ### Iteration 2
 NOTES:
