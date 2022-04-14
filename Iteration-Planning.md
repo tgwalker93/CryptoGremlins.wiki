@@ -54,6 +54,7 @@ For this Iteration, we want to be able to rate user comments, handle any analysi
 3 Points - [Sort coins on homepage by average user rating](https://www.pivotaltracker.com/story/show/181577696)<br />
 3 Points - [View trending coins](https://www.pivotaltracker.com/n/projects/2557899/stories/181577732)<br />
 3 Points - [User wants to see the trending crypto projects based on most number of comments in recent time](https://www.pivotaltracker.com/n/projects/2557899/stories/181601173)<br />
+3 Points - [Rate User Comments](https://www.pivotaltracker.com/n/projects/2557899/stories/181896269)<br />
 3 Points - [View coin recommendations provided by website](https://www.pivotaltracker.com/story/show/181577717)<br />
 
 <img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/PivotalTracker.PNG">
