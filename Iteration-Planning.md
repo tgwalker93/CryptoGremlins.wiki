@@ -34,15 +34,15 @@ User Stories: <br />
 NOTES:
 We want to be able to display the list of Crypto Projects on the website. For this iteration, we want to be able to add comments to user projects. We also want to be able to click on specific crypto projects and be routed to a separate page with information pertaining to that crypto project. At this point, we have an idea of what we need to do. This is where we put in a lot of work in actually building out the project which is why we plan on doing 10 velocity points for this iteration and for the next iteration. We were successful in handling this iteration!
 
-#### Iteration 3 Burndown Chart
-<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/IterationBurndown3.png">
-
 User Stories: <br />
 2 Points - [Leave a review for a specific coin within that coin's "community"](https://www.pivotaltracker.com/story/show/181577587)<br />
 3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/story/show/181603931)<br />
 3 Points - [View most reviewed coins on the platform](https://www.pivotaltracker.com/n/projects/2557899/stories/181601173)<br />
 2 Points - [View a list of coins sorted by market cap, on the homepage](https://www.pivotaltracker.com/story/show/181532678)<br />
 3 Points - [select coin from the list and be taken to a page specifically for that coin that contains relevant statistics and information as well as user reviews](https://www.pivotaltracker.com/story/show/181577562)<br />
+
+#### Iteration 3 Burndown Chart
+<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/IterationBurndown3.png">
 
 ### Iteration 4
 NOTES:
@@ -54,7 +54,6 @@ For this Iteration, we want to be able to rate user comments, handle any analysi
 1 Points - [Sort coins on homepage by average user rating](https://www.pivotaltracker.com/story/show/181577696)<br />
 2 Points - [Flag specific reviews as potentially fake](https://www.pivotaltracker.com/story/show/181603872)<br />
 3 Points - [View coin recommendations provided by website](https://www.pivotaltracker.com/story/show/181577717)<br />
-
 
 <img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/PivotalTracker.PNG">
 
