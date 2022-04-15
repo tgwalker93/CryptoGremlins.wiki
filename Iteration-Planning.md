@@ -59,7 +59,7 @@ Total - 19 Points
 3 Points - [Spam detection](https://www.pivotaltracker.com/n/projects/2557899/stories/181577735) - Working on local, but not on production.<br />
 3 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
 
-<img src="CurrentPivotalTrackerBoard">
+<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/CurrentPivotalTrackerBoard.PNG">
 
 ## Project Expectations
 At this point, we expect to need exactly 1 more iteration to complete our project. Our first Iteration was only a velocity of 3 points, and our second iteration was only a velocity of 6 points. Our third iteration, we completed 12 points. However, there are two tasks that are already done but we just need to figure out how to get it working on the production site. At this point, everybody has an idea of what they need to do and now we can focus on the project.
