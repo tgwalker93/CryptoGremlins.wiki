@@ -25,7 +25,7 @@ You can view the side bar to check out different parts of the system and for det
 * [IN PROGRESS] Integration tests
 * [DONE] Using mock objects or any test doubles
 * [DONE] Continuous integration
-* [DONE] Production monitoring + instrumenting
+* [IN PROGRESS] Production monitoring + instrumenting
 * [NOT STARTED] Acceptance tests
 * [DONE] Event collaboration messaging
 * [DONE] Continuous delivery
