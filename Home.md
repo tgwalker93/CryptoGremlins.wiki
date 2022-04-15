@@ -7,3 +7,5 @@ Welcome to the CryptoGremlins wiki! Our goal of this project is to build a site 
 * React - Front-end Framework
 * Node.js - Backend Framework
 * Jest.js - Testing Framework
+* Production Monitoring - NewRelic
+* Messaging - CloudAMQP/RabbitMQ
