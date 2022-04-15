@@ -1,4 +1,7 @@
-We build our tests using the jest framework.
+We build our tests using the jest framework. The test suite can be executed with (which is configured in our GitHub Actions):
+```
+npm run test
+```
 # Unit Tests
 [crypto-list.test.js](https://github.com/tgwalker93/CryptoGremlins/tree/main/client/src/pages/crypto-list) - This is a unit test to make sure that the React component properly renders.
 
