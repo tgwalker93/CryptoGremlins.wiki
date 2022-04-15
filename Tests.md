@@ -2,11 +2,13 @@ We build our tests using the jest framework.
 # Unit Tests
 [crypto-list.test.js](https://github.com/tgwalker93/CryptoGremlins/tree/main/client/src/pages/crypto-list) - This is a unit test to make sure that the React component properly renders.
 
-[crypto-profile.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/client/src/pages/crypto-profile/crypto-profile.test.js) - This is just a dummy test right now, can't figure out how to test if the unit test will properly render similar to crypto-list.test.js
+[crypto-profile.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/client/src/pages/crypto-profile/crypto-profile.test.js) - This is a unit test to make sure the React component properly renders.
 
-[request.test](https://github.com/tgwalker93/CryptoGremlins/blob/main/data_collector/test/request.test.js) - This test file is for unit tests in our data collector. Currently, we have one unit test that tests that the first crypto is Bitcoin.
+[landing-page.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/client/src/pages/landing-page/landing-page.test.js) - This is a unit test to make sure the React component properly renders.
 
-[request.test](https://github.com/tgwalker93/CryptoGremlins/blob/main/client/src/pages/crypto-list/crypto-list.test.js) - This test file is for unit tests in our data collector. Currently, we have one unit test that tests that the first crypto is Bitcoin.
+[request.test](https://github.com/tgwalker93/CryptoGremlins/blob/main/data_collector/test/request.test.js) - This test file is for unit tests in our data collector. Currently, we have one unit test that tests that the first crypto is Bitcoin, and one unit test to check that the second crypto is Ethereum (because these are the 2 crypto projects with the highest market cap).
+
+
 
 # Integration Tests
-We haven't written any integration tests, but we do plan to add some before the project deadline. 
+[data-analyzer.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/data_analyzer/test/data-analyzer.test.js) - This is an integration test that tests if our data analyzer properly handles comments that have been mis-formatted or that contain illegal characters. It is still in development.
