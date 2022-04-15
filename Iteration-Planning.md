@@ -51,7 +51,7 @@ Total - 15 Points <br />
 NOTES:
 For this Iteration, we want to be able to rate user comments, handle any analysis, and perhaps work on anything that is not actually necessary for completing the bare minimum of the project since this will be the last iteration for our project.
 
-Total - 19 Points <br />
+Total - 16 Points <br />
 3 Points - [Rate User Comments](https://www.pivotaltracker.com/n/projects/2557899/stories/181896269)<br />
 2 Points - [I want to know if the website is up and healthy](https://www.pivotaltracker.com/n/projects/2557899/stories/181905576)<br />
 2 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
@@ -62,4 +62,4 @@ Total - 19 Points <br />
 <img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/CurrentPivotalTrackerBoard.PNG">
 
 ## Project Expectations
-At this point, we expect to need exactly 1 more iteration to complete our project. Our first Iteration was only a velocity of 3 points, and our second iteration was only a velocity of 6 points. Our third iteration, we completed 12 points. However, there are two tasks that are already done but we just need to figure out how to get it working on the production site. At this point, everybody has an idea of what they need to do and now we can focus on the project.
+At this point, we expect to need exactly 1 more iteration to complete our project. Our first Iteration was only a velocity of 3 points, and our second iteration was only a velocity of 6 points. Our third iteration, we completed 15 points. However, there is one tasks that is already done but we just need to figure out how to get it working on the production site. At this point, everybody has an idea of what they need to do and now we can focus on the project.
