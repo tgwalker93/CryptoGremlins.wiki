@@ -5,8 +5,8 @@ npm run test
 # Unit Tests
 [crypto-list.test.js](https://github.com/tgwalker93/CryptoGremlins/tree/main/client/src/pages/crypto-list) - This is a unit test to make sure that the React component properly renders. This test is currently passing.
 
-[crypto-profile.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/client/src/pages/crypto-profile/crypto-profile.test.js) - This is a unit test to make sure the React component properly renders. This test is currently passing.
-We are currently still developing unit tests that will check the individual components of the web page to make sure they are accurate. 
+[crypto-profile.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/client/src/pages/crypto-profile/crypto-profile.test.js) - This is a unit test to make sure the React component properly renders and that the button with "Back To Crypto Listings Page?" is active because if it weren't that would mean there were no results to display, meaning our database was either empty or didn't get the data correctly.
+This test is currently passing.
 
 [landing-page.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/client/src/pages/landing-page/landing-page.test.js) - This is a unit test to make sure the React component properly renders. This test is currently passing.
 
