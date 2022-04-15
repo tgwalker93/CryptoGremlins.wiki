@@ -54,12 +54,12 @@ Total - 19 Points
 3 Points - [Rate User Comments](https://www.pivotaltracker.com/n/projects/2557899/stories/181896269)<br />
 2 Points - [I want to know if the website is up and healthy](https://www.pivotaltracker.com/n/projects/2557899/stories/181905576)<br />
 2 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
-3 Points - [User wants to see the trending crypto projects based on most number of comments in recent time](https://www.pivotaltracker.com/n/projects/2557899/stories/181601173)<br />
+3 Points - [User wants to see the trending crypto projects based on most number of comments in recent time](https://www.pivotaltracker.com/n/projects/2557899/stories/181601173) - Working on local, but not on production.<br />
 3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/n/projects/2557899/stories/181603931)<br />
-3 Points - [Spam detection](https://www.pivotaltracker.com/n/projects/2557899/stories/181577735)<br />
+3 Points - [Spam detection](https://www.pivotaltracker.com/n/projects/2557899/stories/181577735) - Working on local, but not on production.<br />
 3 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
 
-<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/PivotalTracker.PNG">
+<img src="CurrentPivotalTrackerBoard">
 
 ## Project Expectations
-At this point, we expect to need exactly 2 more iterations to complete our project based on our current backlog of [user stories](https://www.pivotaltracker.com/n/projects/2557899). Our first Iteration was only a velocity of 3 points, and our second iteration was only a velocity of 6 points. However, for iteration 3 and 4, we plan to up the velocity to 10 points per iteration. At this point, everybody has an idea of what they need to do and now we can focus on the project.
+At this point, we expect to need exactly 1 more iteration to complete our project. Our first Iteration was only a velocity of 3 points, and our second iteration was only a velocity of 6 points. Our third iteration, we completed 12 points. However, there are two tasks that are already done but we just need to figure out how to get it working on the production site. At this point, everybody has an idea of what they need to do and now we can focus on the project.
