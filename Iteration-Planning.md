@@ -48,8 +48,8 @@ NOTES:
 For this Iteration, we want to be able to rate user comments, handle any analysis, and perhaps work on anything that is not actually necessary for completing the bare minimum of the project since this will be the last iteration for our project.
 
 3 Points - [Rate User Comments](https://www.pivotaltracker.com/n/projects/2557899/stories/181896269)<br />
-3 Points - [I want to know if the website is up and healthy](https://www.pivotaltracker.com/n/projects/2557899/stories/181905576)<br />
-3 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
+2 Points - [I want to know if the website is up and healthy](https://www.pivotaltracker.com/n/projects/2557899/stories/181905576)<br />
+2 Points - [User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)<br />
 3 Points - [User wants to see the trending crypto projects based on most number of comments in recent time](https://www.pivotaltracker.com/n/projects/2557899/stories/181601173)<br />
 3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/n/projects/2557899/stories/181603931)<br />
 3 Points - [Spam detection](https://www.pivotaltracker.com/n/projects/2557899/stories/181577735)<br />
