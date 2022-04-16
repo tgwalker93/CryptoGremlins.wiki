@@ -16,3 +16,22 @@ This test is currently passing.
 
 # Integration Tests
 [data-analyzer.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/data_analyzer/test/data-analyzer.test.js) - This is an integration test that tests if our data analyzer properly handles comments that have been mis-formatted or that contain illegal characters. It is still in development, and is NOT currently passing.
+
+
+# Acceptance Tests
+User: Dana Peterson (Teacher at Manhattan Middle School, Boulder, CO)
+
+|User Story| User Acceptance|
+|:---|:---:|
+|[As a user I want to see a working website that is stable and fast](https://www.pivotaltracker.com/story/show/181731320)|<ul><li>- [ ] </li></ul>|
+|[User wants to enter in information on website](https://www.pivotaltracker.com/story/show/181737325)|<ul><li>- [ ] </li></ul>|
+|[User wants to view data](https://www.pivotaltracker.com/story/show/181737385)|<ul><li>- [ ] </li></ul>|
+|[User able to view spam detection](https://www.pivotaltracker.com/story/show/181577735)|<ul><li>- [ ] </li></ul>|
+|[User able to view list of coins on landing page](https://www.pivotaltracker.com/story/show/181532678)||
+|[User able to navigate to page specifically for crypto project that they click on](https://www.pivotaltracker.com/story/show/181577562)|<ul><li>- [ ] </li></ul>|
+|[User able to leave a comment for a specific coin](https://www.pivotaltracker.com/story/show/181577587)|<ul><li>- [ ] </li></ul>|
+|[User sees crypto projects sorted by market cap on main page by default](https://www.pivotaltracker.com/story/show/181890300)|<ul><li>- [ ] </li></ul>|
+|[User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)|<ul><li>- [ ] </li></ul>|
+|[User wants to know if the website is up and healthy](https://www.pivotaltracker.com/story/show/181905576)|<ul><li>- [ ] </li></ul>|
+|[User wants to see most trending crypto projects based on recent comments](https://www.pivotaltracker.com/story/show/181601173)|<ul><li>- [ ] </li></ul>|
+
