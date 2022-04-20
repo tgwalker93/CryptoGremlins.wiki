@@ -15,7 +15,12 @@ This test is currently passing.
 
 
 # Integration Tests
-[data-analyzer.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/data_analyzer/test/data-analyzer.test.js) - This is an integration test that tests if our data analyzer properly handles comments that have been mis-formatted or that contain illegal characters. It is still in development, and is NOT currently passing.
+[data-analyzer.test.js](https://github.com/tgwalker93/CryptoGremlins/blob/main/data_analyzer/test/data-analyzer.test.js) - This is an integration test that uses mocks and a spy, which tests the following:
+1) Comments are accurately saved into the database (mock database connection)
+2) The data analyzer properly handles comments of improper format such as comments which only include digits in the text
+3) The data analyzer properly identifies the "trending" coins based off number of recent reviews
+
+This test is currently passing.
 
 
 # Acceptance Tests
