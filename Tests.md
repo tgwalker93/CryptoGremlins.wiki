@@ -39,4 +39,6 @@ User: Dana Peterson (Teacher at Manhattan Middle School, Boulder, CO)
 |[User wants to know that the software works well and has been tested](https://www.pivotaltracker.com/story/show/181731283)|<ul><li>- [ ] </li></ul>|
 |[User wants to know if the website is up and healthy](https://www.pivotaltracker.com/story/show/181905576)|<ul><li>- [ ] </li></ul>|
 |[User wants to see most trending crypto projects based on recent comments](https://www.pivotaltracker.com/story/show/181601173)|<ul><li>- [ ] </li></ul>|
+|[User wants to be able to rate other user's comments](https://www.pivotaltracker.com/story/show/181896269)|<ul><li>- [ ] </li></ul>|
+|[User wants to toggle sorting by market cap vs. number of comments](https://www.pivotaltracker.com/story/show/181601173)|<ul><li>- [ ] </li></ul>|
 
