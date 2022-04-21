@@ -26,6 +26,6 @@ You can view the side bar to check out different parts of the system and for det
 * [DONE] Using mock objects or any test doubles
 * [DONE] Continuous integration
 * [DONE] Production monitoring + instrumenting
-* [DONE] Acceptance tests
-* [DONE] Event collaboration messaging
+* [DONE] [Acceptance tests](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
+* [DONE] [Event collaboration messaging - RabbitMQ](https://github.com/tgwalker93/CryptoGremlins/wiki/Event-Collaboration)
 * [DONE] Continuous delivery
