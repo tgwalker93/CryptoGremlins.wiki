@@ -22,6 +22,7 @@ You can view the side bar to check out different parts of the system and for det
 * [DONE] [Data persistence any data store - MongoDB and Mongoose](https://github.com/tgwalker93/CryptoGremlins/wiki/Data-persistence-any-data-store)
 * [DONE] [Rest collaboration internal or API endpoint - Node](https://github.com/tgwalker93/CryptoGremlins/wiki/Rest-collaboration-internal-or-API-endpoint)
 * [DONE] Product environment - Heroku - https://crypto-gremlins.herokuapp.com/
+* [DONE] Staging environment - Heroku - https://crypto-gremlins-staging.herokuapp.com/
 * [DONE] [Integration tests - Jest](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
 * [DONE] [Using mock objects or any test doubles - Jest](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
 * [DONE] [Continuous integration - Github Actions](https://github.com/tgwalker93/CryptoGremlins/wiki/CI-CD-Pipeline)
