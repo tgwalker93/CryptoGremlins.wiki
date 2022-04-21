@@ -12,3 +12,9 @@ The system needed to highlight exciting or up and coming coins, which requires a
 
 ### Trending endpoint
 It reads from the trending table without worrying about when it was last updated and without doing any extra calculations.
+
+### Links
+* [Analyzer code](https://github.com/tgwalker93/CryptoGremlins/blob/main/dataanalyzer/analyzer.js)
+* [Heroku Scheduler](https://dashboard.heroku.com/apps/crypto-gremlins/scheduler)
+* [Trending endpoint](https://github.com/tgwalker93/CryptoGremlins/blob/main/routes/api/trending.js)
+* [Trending DB Schema](https://github.com/tgwalker93/CryptoGremlins/blob/main/db/models/trending.js)
