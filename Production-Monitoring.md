@@ -15,4 +15,5 @@ It provides a variety of helpful monitoring data
 * Throughput
 * Web transaction latency
 * Top slowest transactions
+
 There's a ton of additional data points that can be configured with New Relic, but many of them cost additional money so we didn't more than what's above. 
