@@ -28,4 +28,4 @@ You can view the side bar to check out different parts of the system and for det
 * [DONE] Production monitoring + instrumenting
 * [DONE] [Acceptance tests](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
 * [DONE] [Event collaboration messaging - RabbitMQ](https://github.com/tgwalker93/CryptoGremlins/wiki/Event-Collaboration)
-* [DONE] Continuous delivery
+* [DONE] [Continuous delivery - Heroku](https://github.com/tgwalker93/CryptoGremlins/wiki/CI-CD-Pipeline)
