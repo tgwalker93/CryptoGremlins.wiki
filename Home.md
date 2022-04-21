@@ -15,12 +15,12 @@ We have all major parts of the application up and running including the producti
 
 You can view the side bar to check out different parts of the system and for details about our iterations and teamwork. Here's where we are at in the context of the rubric:
 
-* [DONE] [Web application, basic form, reporting](https://github.com/tgwalker93/CryptoGremlins/wiki/Web-application,-basic-form,-reporting)
+* [DONE] [Web application, basic form, reporting - React](https://github.com/tgwalker93/CryptoGremlins/wiki/Web-application,-basic-form,-reporting)
 * [DONE] [Data collection](https://github.com/tgwalker93/CryptoGremlins/wiki/Data-collection)
 * [DONE] [Data analyzer](https://github.com/tgwalker93/CryptoGremlins/wiki/Data-analyzer)
 * [DONE] [Unit tests - Jest](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
 * [DONE] [Data persistence any data store - MongoDB and Mongoose](https://github.com/tgwalker93/CryptoGremlins/wiki/Data-persistence-any-data-store)
-* [DONE] [Rest collaboration internal or API endpoint](https://github.com/tgwalker93/CryptoGremlins/wiki/Rest-collaboration-internal-or-API-endpoint)
+* [DONE] [Rest collaboration internal or API endpoint - Node](https://github.com/tgwalker93/CryptoGremlins/wiki/Rest-collaboration-internal-or-API-endpoint)
 * [DONE] Product environment - Heroku - https://crypto-gremlins.herokuapp.com/
 * [DONE] [Integration tests - Jest](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
 * [DONE] [Using mock objects or any test doubles - Jest](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
