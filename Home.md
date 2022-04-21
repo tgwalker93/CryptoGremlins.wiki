@@ -18,14 +18,14 @@ You can view the side bar to check out different parts of the system and for det
 * [DONE] Web application, basic form, reporting
 * [DONE] Data collection
 * [DONE] Data analyzer
-* [IN PROGRESS] Unit tests
+* [DONE] Unit tests
 * [DONE] Data persistence any data store
 * [DONE] Rest collaboration internal or API endpoint
 * [DONE] Product environment
-* [IN PROGRESS] Integration tests
+* [DONE] Integration tests
 * [DONE] Using mock objects or any test doubles
 * [DONE] Continuous integration
-* [IN PROGRESS] Production monitoring + instrumenting
-* [NOT STARTED] Acceptance tests
+* [DONE] Production monitoring + instrumenting
+* [DONE] Acceptance tests
 * [DONE] Event collaboration messaging
 * [DONE] Continuous delivery
