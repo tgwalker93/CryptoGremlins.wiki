@@ -11,7 +11,9 @@ Welcome to the CryptoGremlins wiki! Our goal of this project is to build a site 
 * Messaging - CloudAMQP/RabbitMQ
 
 # Homework 8 Update + Links to Rubric Requirements
-We have all major parts of the application up and running including the production website, data collector, data analyzer, event collaboration, and production monitoring. We have tests running in our build pipeline and test coverage across both front end pages, the data collector, and are in progress with tests on the data analyzer. 
+We have all major parts of the application up and running including the production website, data collector, data analyzer, event collaboration, and production monitoring. We have tests running in our build pipeline and test coverage across both front end pages, the data collector, and are in progress with tests on the data analyzer.
+
+[Presentation Slides](https://docs.google.com/presentation/d/10YvbLrOpjekKtxqmnWUNmI1oJ0X7gKuUPaLa4Tv-cYM/edit)
 
 You can view the side bar to check out different parts of the system and for details about our iterations and teamwork. Here's where we are at in the context of the rubric:
 
