@@ -1,4 +1,4 @@
-Welcome to the CryptoGremlins wiki! Our goal of this project is to build a site where you can add comments on crypto projects.
+Welcome to the CryptoGremlins wiki! Our goal of this project is to build a site where you can add reviews on crypto projects.
 
 # Technologies being Used
 * Discord - Team communication
