@@ -32,3 +32,6 @@ You can view the side bar to check out different parts of the system and for det
 * [DONE] [Acceptance tests](https://github.com/tgwalker93/CryptoGremlins/wiki/Tests)
 * [DONE] [Event collaboration messaging - RabbitMQ](https://github.com/tgwalker93/CryptoGremlins/wiki/Event-Collaboration)
 * [DONE] [Continuous delivery - Heroku](https://github.com/tgwalker93/CryptoGremlins/wiki/CI-CD-Pipeline)
+
+## High Level Design
+![image](https://user-images.githubusercontent.com/23727813/166120050-d9767598-4ff9-4f0a-9d13-5bdbf8ddbd11.png)
