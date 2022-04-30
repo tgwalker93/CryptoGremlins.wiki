@@ -59,7 +59,7 @@ Total - 16 Points <br />
 3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/n/projects/2557899/stories/181603931)<br />
 3 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
 
-<img src="https://github.com/tgwalker93/CryptoGremlins/blob/main/images/CurrentPivotalTrackerBoard.PNG">
 
-## Project Expectations
-At this point, we expect to need exactly 1 more iteration to complete our project. Our first Iteration was only a velocity of 3 points, and our second iteration was only a velocity of 6 points. Our third iteration, we completed 15 points. However, there is one tasks that is already done but we just need to figure out how to get it working on the production site. At this point, everybody has an idea of what they need to do and now we can focus on the project.
+## Project Completed
+We finished all our iterations and were able to complete all of our user stories!
+![FinalPivotalTracker](https://user-images.githubusercontent.com/23727813/166103414-5345c9bb-984f-464a-b7c0-e4de7734a377.PNG)
