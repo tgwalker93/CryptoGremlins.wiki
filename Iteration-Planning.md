@@ -59,6 +59,9 @@ Total - 16 Points <br />
 3 Points - [Search a specific crypto project](https://www.pivotaltracker.com/n/projects/2557899/stories/181603931)<br />
 3 Points - [Toggle whether I want to sort by Market Cap or # of reviews](https://www.pivotaltracker.com/story/show/181577625)<br />
 
+#### Iteration 4 Burndown Chart
+![FinalIterationBurndownChart](https://user-images.githubusercontent.com/23727813/166103497-7de61803-bcfa-48b0-8fc0-71f43b145763.png)
+
 
 ## Project Completed
 We finished all our iterations and were able to complete all of our user stories!
